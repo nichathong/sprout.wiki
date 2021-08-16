@@ -1,1 +1,0 @@
-Sprout is an application that helps users to taking care  of their plant. 
