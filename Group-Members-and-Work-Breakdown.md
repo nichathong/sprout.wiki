@@ -18,12 +18,12 @@
 
 ## **Wednesday**
 
-* Shirley/Annie - Continue implementation of visualization on Web application
+* Shirley/Annie - Continue implementation of visualization on Web application, add more features if possible
 * Nicha - Styling
 * Patrick - complete README, test for bugs
 
 ## **Thursday**
-
+everyone
 * complete CSS styling
 * test for bugs
 
