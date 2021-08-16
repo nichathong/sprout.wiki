@@ -7,7 +7,8 @@
 
 * Starting working on the app skeleton base on weekend project (Twitter)
 * Shirley - start implement user authorization on the backend
-* Annie/Patrick - AWS S3 setup, coordinate with Nicha on ideal pictures that we'll using for the apps  
+* Annie - AWS S3 setup, coordinate with Nicha on ideal pictures, and collecting information that needs for the database
+* Patrick - Help Shirley on the backend setup  
 * Nicha - Create Wireframe for the apps, collecting information on what needs to be on the database
 
 ## **Tuesday**
