@@ -14,7 +14,7 @@
 
 * Annie/Nicha Connecting the user backend to frontend to make sure that user auth is working
 * Shirley - populating database for plants
-* Patrick - Making sure the workflow of the group and will fill in the gap where needed
+* Patrick - Making sure the workflow of the group and will fill in the gap where needed (help both frontend and backend)
 
 ## **Wednesday**
 
